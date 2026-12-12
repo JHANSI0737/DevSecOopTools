@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="A practical guide to essential tools for backend developers.">
+  <title>Backend Toolkit | Developer Guide</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b1020;
+      --surface: #141c30;
+      --surface-light: #1b2740;
+      --text: #edf2ff;
+      --muted: #a4b0c8;
+      --accent: #6ee7c2;
+      --border: rgba(164, 176, 200, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 12% 0%, #183b43 0, transparent 34rem),
+        var(--background);
+      color: var(--text);
+      font: 16px/1.65 "Segoe UI", system-ui, sans-serif;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 72px 0 52px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 12px 0;
+      font-size: clamp(2.5rem, 7vw, 4.8rem);
+      letter-spacing: -0.055em;
+      line-height: 1.05;
+    }
+
+    .intro {
+      max-width: 680px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+      margin: 12px 0 22px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+      letter-spacing: -0.035em;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .tool-card {
+      min-height: 205px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: linear-gradient(145deg, var(--surface-light), var(--surface));
+    }
+
+    .tool-card .number {
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+
+    h3 {
+      margin: 10px 0 7px;
+      font-size: 1.2rem;
+    }
+
+    .tool-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .workflow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin: 42px 0;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: rgba(20, 28, 48, 0.72);
+    }
+
+    .workflow strong {
+      display: block;
+      color: var(--accent);
+    }
+
+    .workflow span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      padding: 20px 0 36px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 48px 0 38px;
+      }
+
+      .section-heading {
+        display: block;
+      }
+
+      .section-heading p {
+        margin-top: 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="eyebrow">A practical guide for people behind the APIs</div>
+      <h1>The backend developer's toolkit</h1>
+      <p class="intro">
+        Great backend work is more than writing endpoints. The right tools
+        help you build reliable services, find problems faster, and ship
+        changes with confidence.
+      </p>
+    </header>
+
+    <section aria-labelledby="tools-title">
+      <div class="section-heading">
+        <h2 id="tools-title">Tools that make a difference</h2>
+        <p>Know what each tool is for—and why it matters.</p>
+      </div>
+      <div class="tools">
+        <article class="tool-card">
+          <div class="number">01 / VERSION CONTROL</div>
+          <h3>Git and code hosting</h3>
+          <p>
+            Track changes, review code, and collaborate safely. A clear
+            history makes it easier to understand, share, and revert work.
+          </p>
+        </article>
+        <article class="tool-card">
+          <div class="number">02 / API DEVELOPMENT</div>
+          <h3>API clients and documentation</h3>
+          <p>
+            Send requests, inspect responses, and document contracts.
+            This helps catch integration issues before users do.
+          </p>
+        </article>
+        <article class="tool-card">
+          <div class="number">03 / DATA</div>
+          <h3>Database tools</h3>
+          <p>
+            Explore schemas, query records, and inspect performance.
+            Good database tooling helps protect data and avoid slow queries.
+          </p>
+        </article>
+        <article class="tool-card">
+          <div class="number">04 / TESTING</div>
+          <h3>Automated tests</h3>
+          <p>
+            Verify expected behavior and prevent regressions. Unit,
+            integration, and end-to-end tests each cover different risks.
+          </p>
+        </article>
+        <article class="tool-card">
+          <div class="number">05 / DELIVERY</div>
+          <h3>Containers and CI/CD</h3>
+          <p>
+            Package consistent environments and automate checks and releases.
+            This reduces deployment surprises and repetitive manual work.
+          </p>
+        </article>
+        <article class="tool-card">
+          <div class="number">06 / OPERATIONS</div>
+          <h3>Logs and monitoring</h3>
+          <p>
+            Follow service health, errors, and performance over time.
+            Useful signals make incidents easier to diagnose and resolve.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="workflow" aria-label="How the tools work together">
+      <div>
+        <strong>Build</strong>
+        <span>Write and version your code.</span>
+      </div>
+      <div>
+        <strong>Verify</strong>
+        <span>Test endpoints, data, and behavior.</span>
+      </div>
+      <div>
+        <strong>Ship</strong>
+        <span>Automate a consistent release.</span>
+      </div>
+      <div>
+        <strong>Improve</strong>
+        <span>Use production signals to learn.</span>
+      </div>
+    </section>
+
+    <footer>
+      Use tools that fit the project, keep workflows understandable, and
+      make reliability a shared responsibility.
+    </footer>
+  </main>
+</body>
+</html>
